@@ -246,7 +246,7 @@ html.no-js .reveal,html.no-js .stagger>*{opacity:1;transform:none}
 .hero .b1{width:46vw;height:46vw;right:-10vw;top:-12vw;background:radial-gradient(circle,rgba(34,211,238,.35),transparent 65%)}
 .hero .b2{width:36vw;height:36vw;left:-12vw;bottom:-14vw;background:radial-gradient(circle,rgba(29,78,216,.5),transparent 65%);animation-delay:-7s}
 @keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-4vw,3vw) scale(1.12)}}
-.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:3em;align-items:center}
+.hero-grid{display:block}
 .gauge{position:relative;width:min(100%,300px);aspect-ratio:1;margin:0 auto;justify-self:center}
 .gauge svg{width:100%;height:100%;overflow:visible}
 .gauge .track{fill:none;stroke:rgba(255,255,255,.08);stroke-width:14;stroke-linecap:round}
@@ -367,13 +367,7 @@ html.no-js .reveal,html.no-js .stagger>*{opacity:1;transform:none}
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="top">
-  <div class="grid-bg"></div><div class="blob b1"></div><div class="blob b2"></div>
-  <svg class="flow" viewBox="0 0 1440 500" preserveAspectRatio="none" aria-hidden="true">
-    <defs><linearGradient id="fg" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient></defs>
-    <path d="M-20 380 C 300 300, 500 460, 800 380 S 1200 300, 1460 360"/>
-    <path d="M-20 440 C 260 380, 520 500, 820 430 S 1180 360, 1460 420"/>
-    <path d="M-20 320 C 320 260, 560 400, 860 320 S 1220 240, 1460 300"/>
-  </svg>
+  <div class="grid-bg"></div>
   <div class="wrap hero-grid">
    <div>
     <div class="logo-lockup reveal">
@@ -386,22 +380,6 @@ html.no-js .reveal,html.no-js .stagger>*{opacity:1;transform:none}
     <p class="sub reveal" style="--d:.25s" data-ru="Обслуживание, аварийный выезд и ремонт чиллеров, централей и морозильных установок, холода в вентиляции и VRF-систем — мастерское предприятие из Аугсбурга. Декабрь 2026.">Wartung, Störungsdienst und Instandsetzung von Kaltwassersätzen, Verbund- und Tiefkühlanlagen, RLT-Kälte und VRF-Systemen — Meisterbetrieb aus Augsburg. Dezember 2026.</p>
     <span class="cue reveal" style="--d:.4s"><span class="dot"></span><span data-ru="Листать">Scrollen</span></span>
    </div>
-   <div class="gauge reveal" id="gauge" style="--d:.3s;--len:0;--rot:-120deg">
-    <svg viewBox="0 0 400 400" aria-hidden="true">
-      <defs><linearGradient id="gg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset=".6" stop-color="#2E8FE8"/><stop offset="1" stop-color="#F0964F"/></linearGradient></defs>
-      <path class="track" d="M 80.1 320 A 170 170 0 1 1 319.9 320"/>
-      <path class="arc" id="garc" d="M 80.1 320 A 170 170 0 1 1 319.9 320"/>
-      <g id="gticks"></g>
-      <text class="lab" x="62" y="352">−25 °C</text>
-      <text class="lab" x="296" y="352">+6 °C</text>
-      <g class="needle"><line x1="200" y1="200" x2="200" y2="62"/></g>
-      <circle class="hub" cx="200" cy="200" r="10"/>
-    </svg>
-    <div class="readout"><b id="gval">−25 °C</b><small data-ru="Морозильная камера · уставка">Tiefkühlraum · Sollwert</small></div>
-    <div class="float f1"><span data-ru="Категория I">Kat. I</span><small data-ru="F-газы, без ограничений">F-Gase, alle Füllmengen</small></div>
-    <div class="float f2"><span data-ru="Мастер">Meister</span><small data-ru="холодильная техника">Kälteanlagenbauer</small></div>
-    <div class="float f3"><span data-ru="15 лет">15 Jahre</span><small data-ru="холод · климат · вентиляция">Kälte · Klima · Lüftung</small></div>
-   </div>
   </div>
 </section>
 
@@ -412,8 +390,8 @@ html.no-js .reveal,html.no-js .stagger>*{opacity:1;transform:none}
     <p class="lede reveal" style="--d:.1s" data-ru="Мы — специализированное предприятие по холодильной, климатической и вентиляционной технике со штаб-квартирой в Аугсбурге. Наш профиль: коммерческий и промышленный холод — от холодильной камеры до чиллера с водяным охлаждением.">Wir sind ein Fachbetrieb für Kälte-, Klima- und Lüftungstechnik mit Sitz in Augsburg. Unser Schwerpunkt: die gewerbliche und industrielle Kälte — von der Kühlzelle bis zum wassergekühlten Kaltwassersatz.</p>
     <div class="grid g4 stagger">
       <div class="stat"><span class="big" data-count="15">0</span><small data-ru="лет опыта в холодильной и климатической технике">Jahre Berufserfahrung in der Kälte- und Klimatechnik</small></div>
-      <div class="stat hl"><span class="big" data-ru="Мастер">Meister</span><small data-ru="холодильной техники (Kälteanlagenbauer), ремесленная палата Мюнхена и Верхней Баварии">Kälteanlagenbauer-Handwerk, HWK München und Oberbayern</small></div>
-      <div class="stat"><span class="big white" data-ru="Категория I">Kat. I</span><small data-ru="сертификат по F-газам (ChemKlimaschutzV) — любые объёмы заправки, все виды работ">F-Gase-Sachkunde nach ChemKlimaschutzV — alle Füllmengen, alle Tätigkeiten</small></div>
+      <div class="stat hl"><span class="big" data-ru="Мастер">Meister</span><small>Kälteanlagenbauer-Handwerk, HWK München und Oberbayern</small></div>
+      <div class="stat"><span class="big white">Kat. I</span><small data-ru="сертификат по F-газам (ChemKlimaschutzV) — любые объёмы заправки, все виды работ">F-Gase-Sachkunde nach ChemKlimaschutzV — alle Füllmengen, alle Tätigkeiten</small></div>
       <div class="stat"><span class="big warm">HWK</span><small data-ru="зарегистрированное мастерское предприятие, ремесленная палата Швабии">Eingetragener Meisterbetrieb, Handwerkskammer für Schwaben</small></div>
     </div>
 
